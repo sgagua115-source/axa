@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #090609;
+  color: white;
+  padding: 30px 6%;
+}
+
+.card1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px;
+  background: #1b101a;
+  border: 1px solid #b84b82;
+  border-radius: 20px;
+  margin-bottom: 35px;
+}
+
+.card1 .info {
+  flex: 1;
+}
+
+.card1 h1 {
+  color: #ff8ac5;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.card1 p {
+  color: #d8c5d1;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.card1 img {
+  width: 45%;
+  height: 280px;
+  object-fit: fill;
+  border-radius: 15px;
+}
+
+
+
+.gallery {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 25px;
+  
+}
+
+.gallery img {
+  width: 80%;
+  height: 650px;
+  object-fit:fill ;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid #75415e;
+  transition: .4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
+}
+
+
+
+.booking {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #1b101a;
+  border: 1px solid #b84b82;
+  border-radius: 20px;
+}
+
+.booking h2 {
+  text-align: center;
+  color: #ff8ac5;
+  margin-bottom: 25px;
+}
+
+.booking label {
+  display: block;
+  margin: 15px 0 8px;
+}
+
+.booking input {
+  width: 100%;
+  padding: 13px;
+  background: #090609;
+  color: white;
+  border: 1px solid #b84b82;
+  border-radius: 10px;
+}
+
+.booking button {
+  width: 100%;
+  margin-top: 25px;
+  height: 50px;
+  background-color: #ff8ac5;
+  border-radius: 10px;
+  
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .card1 {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .card1 h1 {
+    font-size: 30px;
+  }
+
+  .card1 img {
+    width: 100%;
+    height: 230px;
+  }
+
+  .gallery img {
+    height: 220px;
+  }
+
+  .booking {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .card1 h1 {
+    font-size: 25px;
+  }
+
+  .gallery img {
+    height: 180px;
+  }
+}

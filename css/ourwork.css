@@ -1,0 +1,1053 @@
+@font-face {
+  font-family: "MyFont";
+  src: url("../fonts/Fira_Sans/FiraSans-ThinItalic.ttf") format("truetype");
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    font-family: "MyFont";
+    background-color: #f3f3c3;
+
+}
+
+nav{
+  background-color: #f3f3c3;
+  color: rgb(14, 34, 17);
+  height: 100px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+
+
+
+  
+}
+.container-fluid{
+  width: 94%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+.navbar-brand{
+  width: 230px;
+}
+.nav-overflow{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: center;
+
+}
+ul{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+  width: 70%;
+}
+.navbar-brand{
+  font-size: 22px;
+  margin-left: 3%;
+  overflow: hidden;
+}
+.navbar-nav{
+   margin-left: 5%;
+   margin-top: 5px;
+}
+.nav-item1{
+  margin-left: 3%;
+
+}
+.btnnn1{
+  background-color: #f3f3c3;
+  border: 1px solid black;
+  height: 35px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+  
+  
+}
+a{
+  color: rgb(76, 76, 76);
+}
+#sel{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: blue;
+  color: rgb(1, 1, 1);
+
+}
+
+.txt{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    column-gap: 5%;
+}
+.P1{
+  padding: 30px;
+  height: 75px;
+}
+.h1{
+    color: black;
+    font-size: 50px;
+}
+
+.p1{
+    color: black;
+    font-size: 25px;
+}
+
+.box1{
+    width: 100%;
+    height: 775px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.img1{
+    width: 94%;
+    height: 650px;
+    border-radius: 15px;
+
+}
+.H2{
+    margin-left: 4%;
+}
+.h2{
+    font-size: 50px;
+    color: black;
+    
+    
+}
+
+.p2{
+    padding: 30px;
+    height: 75px;
+    font-size: 25px;
+    color: black;
+}
+
+.container{
+    min-width:100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+
+}
+
+.container img{
+    object-fit: cover;
+    cursor: pointer;
+    transition: 
+     transform 0.35s ease,
+     filter 0.35s ease;
+    
+}
+.container:hover img:not(:hover){
+    filter: blur(4px);
+}
+.container img:hover{
+    transform: scale(1.5);
+    z-index: 10;
+    position: relative;
+    box-shadow: 0px 10px 30px rgb(0, 0, 0);
+}
+
+.i1,.i2,.i3,.i4{
+    width: 20%;
+}
+.i1{
+    height: 300px;
+}
+.i2{
+    height: 270px;
+}
+.i3{
+    height: 380px;
+}
+.i4{
+    height: 210px;
+}
+.r{
+    width: 100%;
+    border-radius: 15px;
+}
+.r1{
+    height: 250px;
+
+}
+.r2{
+    height: 180px;
+
+}
+.r3{
+    height: 320px;
+
+}
+.r4{
+    height: 140px;
+
+}
+.xtx1{
+    height: 300px;
+}
+
+.box3{
+    width: 96%;
+    height: 400px;
+
+}
+.bo{
+    height: 400px;
+    width: 100%;
+    border-radius: 15px;
+}
+
+.h3{
+    font-size: 35px;
+    margin: 5%;
+    color: black;
+
+}
+.p3{
+    font-size: 20px;
+    color: black;
+
+
+}
+
+.container2{
+    min-width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.container2 img{
+    object-fit: cover;
+    cursor: pointer;
+    transition: 
+     transform 0.35s ease,
+     filter 0.35s ease;
+    ;
+}
+.container2:hover img:not(:hover){
+    filter: blur(4px);
+}
+.container2 img:hover{
+    transform: scale(1.5);
+    z-index: 10;
+    position: relative;
+    box-shadow: 0px 10px 30px rgb(0, 0, 0);
+}
+
+.A1,.A2,.A3,.A4{
+    width: 20%;
+}
+.A1{
+    height: 250px;
+}
+.A2{
+    height: 180px;
+}
+.A3{
+    height: 320px;
+}
+.A4{
+    height: 200px;
+}
+.b1{
+    width: 100%;
+    height: 250px;
+
+}
+.b2{
+    width: 100%;
+    height: 180px;
+}
+.b3{
+    width: 100%;
+    height: 320px;
+}
+.b4{
+    width: 100%;
+    height: 200px;
+}
+.B2{
+    border-radius: 15px;
+    width: 100%;
+}
+
+.box2{
+    width: 94%;
+    height: 450px;
+
+}
+.imm{
+    width: 100%;
+    height: 450px;
+    border-radius: 15px;
+}
+
+.h4{
+    font-size: 35px;
+    color: black;
+    margin: 5%;
+    margin-top: 60px;
+}
+.p4{
+    font-size: 25px;
+    color: black;
+    margin-left: 40%;
+    margin-top: -60px;
+
+}
+
+
+.container3{
+    min-width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap; 
+    margin-top: 75px; 
+}
+.container3 img{
+    object-fit: cover;
+    cursor: pointer;
+    transition: 
+     transform 0.35s ease,
+     filter 0.35s ease;
+    ;
+}
+.container3:hover img:not(:hover){
+    filter: blur(4px);
+}
+.container3 img:hover{
+    transform: scale(1.5);
+    z-index: 10;
+    position: relative;
+    box-shadow: 0px 10px 30px rgb(0, 0, 0);
+}
+.X1,.X2,.X3,.X4{
+    width: 20%;
+}
+.X1{
+    height: 250px;
+}
+.X2{
+    height: 180px;
+}
+.X3{
+    height: 320px;
+}
+.X4{
+    height: 180px;
+}
+.xx{
+    border-radius: 15px;
+    width: 100%;
+}
+.xx1{
+    height: 250px;
+    width: 100%;
+}
+.xx2{
+    height: 180px;
+    width: 100%;
+}
+.xx3{
+    height: 320px;
+    width: 100%;
+}
+.xx4{
+    height: 180px;
+    width: 100%;
+}
+
+
+.cd{
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1{
+  width: 90%;
+  height: 600px;
+  background-color: #dddd69;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  padding: 30px;
+
+
+}
+.img10{
+  width: 90%;
+  height: 90%;
+  border-radius: 5px;
+  
+
+}
+.text .img{
+   border:2px none black;
+   position: absolute;
+}
+.img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  min-width: 50%;
+  height: 100%;
+
+}
+text{
+  min-width: 40%;
+  color: rgb(14, 34, 17);
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+
+}
+.harmony{
+  font-size: 80px;
+  color: rgb(14, 34, 17);
+
+}
+.at{
+  font-size: 20px;
+  color: rgb(14, 34, 17);
+
+}
+.bbtn{
+  max-width: 190px;
+  height: 25px;
+  background-color: rgb(14, 34, 17);
+  color: white;
+  border-radius: 5px;
+}
+
+.bbx{
+    min-width: 100%;
+    display: flex;
+    align-items: center;justify-content: center;
+}
+
+
+.txt{
+    padding: 20px;
+    overflow: hidden;
+}
+
+
+
+.end{
+  background-color: white;
+  color: black;
+  border-radius: 15px;
+  width: 100%;
+  height: 870px;
+
+}
+header {
+    margin: 3% 0 0 1%;
+}
+
+header h1 {
+    font-size: 45px;
+    font-weight: 400;
+    margin: 0;
+}
+
+header p {
+    font-size: 17px;
+    margin: 6% 0 0 1%;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1.2fr 0.7fr 1.4fr 1.2fr 1.6fr;
+    gap: 2%;
+    margin: 4% 1.3%;
+}
+
+main h3 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 8% 0;
+}
+
+main p {
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 10% 0;
+}
+
+.A p:nth-of-type(2) {
+    margin-top: 25%;
+}
+
+.A p:nth-of-type(3) {
+    margin-top: -4%;
+}
+
+.C p:nth-of-type(2) {
+    margin-top: 17%;
+}
+
+.E label {
+    display: block;
+    margin: 15% 0 3% 0;
+}
+
+.E input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 10px;
+    background: transparent;
+}
+
+.E input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0 2% 0 0;
+}
+
+.E button {
+    padding: 13px 20px;
+    background: transparent;
+    border: 1px solid #555;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+footer {
+    margin: 4% 3%;
+    font-size: 15px;
+}
+
+
+
+
+img {
+    max-width: 100%;
+}
+
+
+
+.container-fluid {
+    width: 94%;
+    min-width: 0;
+}
+
+.nav-overflow {
+    min-width: 0;
+}
+
+ul {
+    min-width: 0;
+}
+
+
+
+.box1 {
+    width: 100%;
+    height: auto;
+    padding: 20px 0;
+}
+
+.img1 {
+    width: 94%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+
+
+.container,
+.container2,
+.container3 {
+    width: 94%;
+    min-width: 0;
+    height: auto;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.i1, .i2, .i3, .i4,
+.A1, .A2, .A3, .A4,
+.X1, .X2, .X3, .X4 {
+    width: calc(25% - 20px);
+    min-width: 0;
+}
+
+.container img,
+.container2 img,
+.container3 img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.35s ease,
+                filter 0.35s ease;
+}
+
+.container img:hover,
+.container2 img:hover,
+.container3 img:hover {
+    transform: scale(1.04);
+    z-index: 2;
+}
+
+
+
+.box2,
+.box3 {
+    width: 94%;
+    height: auto;
+    margin: 30px auto;
+}
+
+.bo,
+.imm {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+
+.p1,
+.p2,
+.p3,
+.p4 {
+    height: auto;
+    padding: 15px;
+    line-height: 1.6;
+}
+
+.p4 {
+    margin: 20px 4%;
+}
+
+.harmony {
+    font-size: clamp(35px, 5vw, 80px);
+}
+
+
+
+.cd {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 0;
+}
+
+.card1 {
+    width: 90%;
+    height: auto;
+    min-height: 450px;
+    gap: 25px;
+}
+
+.img {
+    min-width: 0;
+    width: 50%;
+}
+
+.img10 {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.text {
+    min-width: 0;
+    width: 50%;
+}
+
+
+
+.end {
+    width: 100%;
+    height: auto;
+    padding: 30px 15px;
+}
+
+main {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+
+
+@media screen and (max-width: 1100px){
+    .at{
+        margin-top: -75px;
+    }
+    .bbtn{
+        margin-top: -130px;
+    }
+}
+@media screen and (max-width: 1090px){
+    .card1{
+        display: flex;
+        flex-direction: column;
+        height: 1150px;
+
+    }
+    .text{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .att{
+        height: 150px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 35px;
+    }
+     .bbtn{
+        margin-top: 18px;
+     }
+    .at{
+        margin-top: 35px;
+    }
+
+    .btnnn1{
+        display: none;
+    }
+    .img{
+        min-width: 98%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .img10{
+        min-width: 90%;
+        height: 100%;
+
+    }
+
+
+}
+
+
+
+@media screen and (max-width: 950px) {
+
+    .bbtn{
+        margin-top: 75px;
+    }
+    .at{
+        margin-top: 75px;
+    }
+    .img{
+        height: auto;
+        min-width:98%;
+    }
+    .img10{
+        min-width: 90%;
+        height: auto;
+    }
+
+    .i1, .i2, .i3, .i4,
+    .A1, .A2, .A3, .A4,
+    .X1, .X2, .X3, .X4 {
+        width: calc(50% - 15px);
+    }
+
+    .container img,
+    .container2 img,
+    .container3 img {
+        height: 280px;
+    }
+
+    .card1 {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .text,
+   
+
+    main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .end {
+        padding: 25px;
+    }
+}
+
+
+
+@media screen and (max-width: 900px) {
+
+    .container,.container2,.container3{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        height: 1150px;
+    }
+    .X4,.X3,.X2,.X1,.A4,.A3,.A2,.A1,.i4,.i3,.i2,.i1{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .r,.B2,.xx{
+        width: 90%;
+    }
+    .box1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 90%;
+        height: auto;
+    }
+    .harmony,.at,.bbtn {
+        margin-top: 15px;
+    }
+    .at{
+        margin-top: 170px;
+    }
+    .bbtn{
+        margin-top: 45px;
+    }
+  
+
+    .bbx{
+        margin-top: 110px;
+    }
+
+    .end {
+    height: auto;
+    padding: 20px;
+  }
+
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media screen and (max-width: 800px){
+.login1{
+    display: none;
+    
+  }
+}
+
+@media screen and (max-width: 720px){
+
+  .contact1{
+    display: none;
+  } 
+}
+
+   @media screen and (max-width: 680px){
+
+  .aboutus1{
+    display: none;
+  } 
+}
+
+@media screen and (max-width: 580px){
+  .ourwork1{
+    display: none;
+  }
+}
+
+
+@media screen and (max-width: 720px){
+
+  .contact1{
+    display: none;
+  } 
+   
+  .oxx{
+    padding: 30px;
+  }
+}
+
+@media screen and (max-width: 680px){
+
+  .aboutus1{
+    display: none;
+  } 
+}
+
+
+@media screen and (max-width: 600px) {
+
+   
+
+    .txt {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .h1,
+    .h2 {
+        font-size: 36px;
+    }
+
+    .p1,
+    .p2 {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .box1 {
+        padding: 10px 0;
+    }
+
+    .img1 {
+        aspect-ratio: 1 / 1;
+    }
+
+    .i1, .i2, .i3, .i4,
+    .A1, .A2, .A3, .A4,
+    .X1, .X2, .X3, .X4 {
+        width: 100%;
+    }
+    .bbtn{
+        margin: top 220px; ;
+    }
+
+    .container img,
+    .container2 img,
+    .container3 img {
+        height: 280px;
+    }
+
+    .container,
+    .container2,
+    .container3 {
+        gap: 20px;
+    }
+
+    .h4 {
+        font-size: 28px;
+        margin: 20px;
+    }
+
+    .p4 {
+        margin: 15px;
+        font-size: 18px;
+    }
+
+    .card1 {
+        width: 94%;
+        padding: 15px;
+    }
+
+    .harmony {
+        font-size: 38px;
+    }
+
+   
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .end {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .h1,
+    .h2 {
+        font-size: 30px;
+    }
+
+    .harmony {
+        font-size: 32px;
+    }
+
+    .container img,
+    .container2 img,
+    .container3 img {
+        height: 230px;
+    }
+
+    
+}
+
+
+@media screen and (max-width: 620px){
+  .logimg{
+    width: 70%;
+  }
+  .but{
+    width: 40%;
+  }
+  
+}
+
+@media screen and (max-width: 580px){
+  .ourwork1{
+    display: none;
+  }
+  .at{
+    margin-top: 270px;
+  }
+}
+@media screen and (max-width: 430px){
+ .service1{
+    display: none;
+  }
+}
+
+
+
+
+
+
